@@ -4,9 +4,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-#include <stdio.h>
-
 #include <Python.h>
+
+#include <stdio.h>
 
 #include "dbus_bindings-internal.h"
 
